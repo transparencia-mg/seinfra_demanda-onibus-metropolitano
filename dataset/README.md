@@ -6,13 +6,11 @@ Os dados são consolidados pela Diretoria de Gestão Estratégica de Informaçõ
 
 **Dicionário de dados**
 
-| Coluna | Tipo (formato) | Descrição |
-|---|---|---|
-| mes_referencia | string (AAAA-MM) | Mês e ano de referência da demanda. |
-| cod_linha | string | Código da linha. Ex.: 1000. |
-| demanda_total | integer | Total de passageiros transportados na linha no mês. Inclui gratuidades e integrações. |
-| demanda_gratuidade | integer | Passageiros que embarcaram com benefício de gratuidade no mês. |
-| demanda_integracao | integer | Passageiros que embarcaram com integração tarifária no mês. |
+- `mes_referencia` – string (AAAA-MM): mês e ano de referência da demanda.
+- `cod_linha` – string: código da linha. Ex.: 1000.
+- `demanda_total` – integer: total de passageiros transportados na linha no mês. Inclui gratuidades e integrações.
+- `demanda_gratuidade` – integer: passageiros que embarcaram com benefício de gratuidade no mês.
+- `demanda_integracao` – integer: passageiros que embarcaram com integração tarifária no mês.
 
 **Observações**
 
