@@ -382,6 +382,44 @@
       },
       "scheme": "file",
       "title": "Outubro 2026"
+    },
+    {
+      "description": "Demanda mensal por linha do transporte metropolitano por ônibus da RMBH (linhas sob gestão da SEINFRA), novembro de 2026: 697 códigos de linha e 10.975.249 embarques no mês, incluindo gratuidades e integrações. Variantes do mesmo código (ex.: 3793 2) estão somadas no código base. Fonte: bilhetagem eletrônica.",
+      "dialect": {
+        "delimiter": ";"
+      },
+      "encoding": "utf-8-sig",
+      "format": "csv",
+      "hashing": "md5",
+      "name": "demanda-mensal-onibus-metropolitano_2026-11",
+      "path": "data/demanda-mensal-onibus-metropolitano_2026-11.csv",
+      "profile": "tabular-data-resource",
+      "schema": {
+        "fields": [
+          {
+            "name": "mes_referencia",
+            "type": "string"
+          },
+          {
+            "name": "cod_linha",
+            "type": "string"
+          },
+          {
+            "name": "demanda_total",
+            "type": "integer"
+          },
+          {
+            "name": "demanda_gratuidade",
+            "type": "integer"
+          },
+          {
+            "name": "demanda_integracao",
+            "type": "integer"
+          }
+        ]
+      },
+      "scheme": "file",
+      "title": "Novembro 2026"
     }
   ],
   "title": "Demanda ônibus metropolitano"
