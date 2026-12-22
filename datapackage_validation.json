@@ -1,6 +1,6 @@
 {
   "version": "4.16.6",
-  "time": 0.25,
+  "time": 0.31,
   "errors": [],
   "tasks": [
     {
@@ -48,7 +48,7 @@
           "rows": 684
         }
       },
-      "time": 0.019,
+      "time": 0.021,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -121,7 +121,7 @@
           "rows": 693
         }
       },
-      "time": 0.018,
+      "time": 0.02,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -194,7 +194,7 @@
           "rows": 695
         }
       },
-      "time": 0.017,
+      "time": 0.021,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -267,7 +267,7 @@
           "rows": 694
         }
       },
-      "time": 0.017,
+      "time": 0.022,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -340,7 +340,7 @@
           "rows": 698
         }
       },
-      "time": 0.017,
+      "time": 0.021,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -486,7 +486,7 @@
           "rows": 693
         }
       },
-      "time": 0.018,
+      "time": 0.021,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -559,7 +559,7 @@
           "rows": 693
         }
       },
-      "time": 0.017,
+      "time": 0.02,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -632,7 +632,7 @@
           "rows": 691
         }
       },
-      "time": 0.017,
+      "time": 0.02,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -705,7 +705,80 @@
           "rows": 699
         }
       },
-      "time": 0.017,
+      "time": 0.02,
+      "scope": [
+        "hash-count-error",
+        "byte-count-error",
+        "field-count-error",
+        "row-count-error",
+        "blank-header",
+        "extra-label",
+        "missing-label",
+        "blank-label",
+        "duplicate-label",
+        "incorrect-label",
+        "blank-row",
+        "primary-key-error",
+        "foreign-key-error",
+        "extra-cell",
+        "missing-cell",
+        "type-error",
+        "constraint-error",
+        "unique-error"
+      ],
+      "partial": false,
+      "errors": [],
+      "stats": {
+        "errors": 0
+      },
+      "valid": true
+    },
+    {
+      "resource": {
+        "description": "Demanda mensal por linha do transporte metropolitano por ônibus da RMBH (linhas sob gestão da SEINFRA), novembro de 2026: 697 códigos de linha e 10.975.249 embarques no mês, incluindo gratuidades e integrações. Variantes do mesmo código (ex.: 3793 2) estão somadas no código base. Fonte: bilhetagem eletrônica.",
+        "dialect": {
+          "delimiter": ";"
+        },
+        "encoding": "utf-8-sig",
+        "format": "csv",
+        "hashing": "md5",
+        "name": "demanda-mensal-onibus-metropolitano_2026-11",
+        "path": "data/demanda-mensal-onibus-metropolitano_2026-11.csv",
+        "profile": "tabular-data-resource",
+        "schema": {
+          "fields": [
+            {
+              "name": "mes_referencia",
+              "type": "string"
+            },
+            {
+              "name": "cod_linha",
+              "type": "string"
+            },
+            {
+              "name": "demanda_total",
+              "type": "integer"
+            },
+            {
+              "name": "demanda_gratuidade",
+              "type": "integer"
+            },
+            {
+              "name": "demanda_integracao",
+              "type": "integer"
+            }
+          ]
+        },
+        "scheme": "file",
+        "title": "Novembro 2026",
+        "stats": {
+          "hash": "ec46ea5ec7aa1b827f8f061fe1d9d9de",
+          "bytes": 18473,
+          "fields": 5,
+          "rows": 697
+        }
+      },
+      "time": 0.021,
       "scope": [
         "hash-count-error",
         "byte-count-error",
@@ -736,7 +809,7 @@
   ],
   "stats": {
     "errors": 0,
-    "tasks": 10
+    "tasks": 11
   },
   "valid": true
 }
