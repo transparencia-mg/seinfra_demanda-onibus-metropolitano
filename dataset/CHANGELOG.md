@@ -3,6 +3,10 @@
 Documentação das principais alterações deste repositório.
 Baseado na filosofia [Mantenha um Changelog](https://keepachangelog.com/pt-BR/1.0.0/).
 
+### [1.3.0] - 2026-12-22
+
+- Incluído o recurso `demanda-mensal-onibus-metropolitano_2026-11` (Novembro 2026): 697 códigos de linha, 10.975.249 embarques.
+
 ### [1.2.0] - 2026-11-17
 
 - Reprocessada a publicação no portal (a sincronização anterior foi interrompida por erro 500 do portal).
